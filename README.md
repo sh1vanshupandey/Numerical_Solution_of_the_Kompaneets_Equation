@@ -1,8 +1,5 @@
 # Numerical Solution of the Kompaneets Equation: Thermal Comptonization Solver
 
-**Course:** High Energy Particle Astrophysics (PH6710)  
-**Author:** Shivanshu Pandey (Roll No: PH25MSCST11028)  
-**Full Report:** [report/ph25mscst11028_hepa_report.pdf](report/ph25mscst11028_hepa_report.pdf)
 
 ---
 
